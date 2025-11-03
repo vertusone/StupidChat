@@ -6,7 +6,7 @@ $projectRoot = Split-Path -Parent $MyInvocation.MyCommand.Definition
 
 # Launch .NET API in background
 Write-Host "Starting .NET API..." -ForegroundColor Yellow
-Start-Process powershell -ArgumentList "-NoExit", "-Command", "cd '$projectRoot\api\StupidChat'; dotnet run" -WindowStyle Normal
+Start-Process powershell -ArgumentList "-NoExit", "-Command", "cd '$projectRoot\api\StupidChat.API'; dotnet run" -WindowStyle Normal
 
 # Wait a bit for API to start
 Start-Sleep -Seconds 3

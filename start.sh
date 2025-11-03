@@ -23,7 +23,7 @@ trap cleanup SIGINT SIGTERM
 
 # Launch .NET API in background
 echo -e "\033[33mStarting .NET API...\033[0m"
-cd "$SCRIPT_DIR/api/StupidChat"
+cd "$SCRIPT_DIR/api/StupidChat.API"
 dotnet run &
 API_PID=$!
 
